@@ -1,20 +1,17 @@
 <div align="center">
 
-<img align="left" width="300" height="200" src="https://files.catbox.moe/qc22ps.png"> 
-
-⠀⠀
-
-ac:⠀⠀[@frigiddoctoratus on tumblr!](https://www.tumblr.com/frigiddoctoratus)
+$\color{#1f9400}{JAKE:⠀Im⠀doing⠀this⠀for⠀me.}$
 
 
-$\color{#ff6ff2}{melody⠀⠀or⠀⠀roxy⠀⠀৴⠀⠀eridan}$
-
-$\color{#ff6ff2}{(≧ᗜ≦)⠀⠀she⠀⠀৴⠀⠀they⠀⠀৴⠀⠀it}$
-
-$\color{#ff6ff2}{c+h⠀⠀freely⠀⠀ପଓ⠀⠀w2i}$
+<img width="450" height="300" src="https://cdn.beyondcanon.com/assets/story/homestuck-beyond-canon/panels/1138.png"> 
 
 
-![](https://komarev.com/ghpvc/?username=m3lzy4yy&color=6a006a&style=plastic&label=wwizards&abbreviated=true)
+$\color{#1f9400}{melody⠀⠀or⠀⠀jake}$
+
+$\color{#1f9400}{(≧ᗜ≦)⠀⠀c+h⠀freely⠀,⠀w2i⠀,⠀iwc}$
+
+
+![](https://komarev.com/ghpvc/?username=m3lzy4yy&color=1f9400&style=plastic&label=chums&abbreviated=true)
 
 
 
