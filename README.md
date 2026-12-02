@@ -11,7 +11,7 @@ $\color{#1f9400}{melody⠀⠀or⠀⠀jake⠀⠀:B}$
 $\color{#1f9400}{(> ﹏ <)⠀⠀c+h⠀freely⠀,⠀w2i⠀,⠀iwc}$
 
 
-![](https://komarev.com/ghpvc/?username=m3lzy4yy&color=1f9400&style=plastic&label=chums&abbreviated=true)
+![](https://komarev.com/ghpvc/?username=DlRKJAKE&color=1f9400&style=plastic&label=chums&abbreviated=true)
 
 
 
