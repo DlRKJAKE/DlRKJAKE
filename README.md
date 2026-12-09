@@ -8,7 +8,7 @@
 
 ⠀
 
-<img align="left" width="300" height="250" src="https://files.catbox.moe/dmeohs.png"> 
+<img align="left" width="300" height="270" src="https://files.catbox.moe/dmeohs.png"> 
 
 melody⠀**or**⠀jake⠀𐂯⠀she⠀they⠀it
 
