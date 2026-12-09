@@ -1,10 +1,10 @@
 <div align="center">
 
-“⠀So⠀ill⠀call⠀you⠀medicine⠀”
+“⠀So⠀ill⠀call⠀you⠀medicine.⠀”
 
 <img width="400" height="200" src="https://files.catbox.moe/kl28g6.jpg">
 
-“⠀you⠀can⠀ease⠀my⠀pain⠀”
+“⠀You⠀can⠀ease⠀my⠀pain.⠀”
 
 ⠀
 
